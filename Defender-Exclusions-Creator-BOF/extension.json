@@ -4,7 +4,7 @@
   "command_name": "cGenerateDefenderExclusion",
   "extension_author": "converted for sliver",
   "original_author": "Octoberfest7",
-  "repo_url": "https://github.com/Octoberfest7/Defender-Exclusions-Creator-BOF",
+  "repo_url": "https://github.com/EspressoCake/Defender-Exclusions-Creator-BOF",
   "help": "Add or remove Windows Defender exclusions (extensions, processes, folders)",
   "long_help": "Usage: cGenerateDefenderExclusion (add|remove) (path|process|extension) thing_to_add [optional computer name]",
   "depends_on": "coff-loader",

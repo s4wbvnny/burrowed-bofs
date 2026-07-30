@@ -4,7 +4,7 @@
   "command_name": "HijackablePathCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check for writable directories in system PATH",
   "long_help": "Enumerates the system PATH environment variable and checks each directory for write permissions. Writable directories in PATH can be abused for DLL hijacking or binary planting.",
   "depends_on": "coff-loader",

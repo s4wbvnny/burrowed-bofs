@@ -4,7 +4,7 @@
   "command_name": "ModifiableAutorunCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check for modifiable autorun registry entries",
   "long_help": "Enumerates autorun registry locations and checks if any autorun entries point to modifiable files or locations that could be abused for persistence or privilege escalation.",
   "depends_on": "coff-loader",

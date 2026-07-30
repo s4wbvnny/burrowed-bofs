@@ -4,7 +4,7 @@
   "command_name": "AlwaysInstallElevatedCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check if AlwaysInstallElevated privilege escalation vulnerability exists",
   "long_help": "Checks registry keys for AlwaysInstallElevated policy which allows non-privileged users to install MSI packages with elevated privileges",
   "depends_on": "coff-loader",

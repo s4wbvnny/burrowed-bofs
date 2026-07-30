@@ -4,7 +4,7 @@
   "command_name": "ModifiableSVCCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check for modifiable Windows services",
   "long_help": "Enumerates Windows services and checks if any service binaries or their directories can be modified, which could lead to privilege escalation.",
   "depends_on": "coff-loader",

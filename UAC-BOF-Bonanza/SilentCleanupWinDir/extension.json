@@ -4,7 +4,7 @@
   "command_name": "SilentCleanupWinDir",
   "extension_author": "icyguider",
   "original_author": "icyguider",
-  "repo_url": "NA",
+  "repo_url": "https://github.com/icyguider/UAC-BOF-Bonanza",
   "help": "Perform UAC bypass via the \"Environment\\windir\" registry key and SilentCleanup scheduled task",
   "long_help": "",
   "depends_on": "coff-loader",

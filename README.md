@@ -4,7 +4,7 @@ This repository contains a curated collection of Beacon Object Files (BOFs) conf
 
 ## Components
 
-This project bundles the following BOF suites (Total 48 extensions):
+This project bundles the following BOF suites (Total 49 extensions):
 
 *   **PrivKit** (10 extensions): Windows privilege escalation checks.
 *   **SQL-BOF** (28 extensions): Tools for interacting with SQL servers.

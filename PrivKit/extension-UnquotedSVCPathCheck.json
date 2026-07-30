@@ -4,7 +4,7 @@
   "command_name": "UnquotedSVCPathCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check for unquoted service path vulnerabilities",
   "long_help": "Enumerates Windows services and identifies services with unquoted paths containing spaces that could be exploited for privilege escalation through binary hijacking.",
   "depends_on": "coff-loader",

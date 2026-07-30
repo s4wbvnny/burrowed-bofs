@@ -4,7 +4,7 @@
   "command_name": "PowerShellHistoryCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check for PowerShell command history",
   "long_help": "Reads the PowerShell history file (ConsoleHost_history.txt) which may contain sensitive information like credentials, commands, or internal network information.",
   "depends_on": "coff-loader",

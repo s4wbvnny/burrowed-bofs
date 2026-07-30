@@ -4,7 +4,7 @@
   "command_name": "TokenPrivilegesCheck",
   "extension_author": "converted for sliver",
   "original_author": "merterpreter and nickvourd",
-  "repo_url": "https://github.com/nickvourd/PrivKit",
+  "repo_url": "https://github.com/mertdas/PrivKit",
   "help": "Check current token privileges",
   "long_help": "Enumerates all privileges of the current access token and identifies dangerous privileges that could be used for privilege escalation (e.g., SeDebugPrivilege, SeImpersonatePrivilege).",
   "depends_on": "coff-loader",

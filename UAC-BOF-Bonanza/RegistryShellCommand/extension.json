@@ -4,7 +4,7 @@
   "command_name": "RegistryShellCommand",
   "extension_author": "icyguider",
   "original_author": "icyguider",
-  "repo_url": "NA",
+  "repo_url": "https://github.com/icyguider/UAC-BOF-Bonanza",
   "help": "Perform UAC bypass via modifying the \"ms-settings\\Shell\\Open\\command\" registry key",
   "long_help": "",
   "depends_on": "coff-loader",
