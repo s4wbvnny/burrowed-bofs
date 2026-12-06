@@ -63,5 +63,9 @@ A huge thank you to the authors of these amazing BOFs:
 *   **[SlimeOnSecurity](https://github.com/SlimeOnSecurity)** for `PrintSpoofer-BOF`.
 *   **[0xb11a1](https://github.com/0xb11a1)** for the Rust-based `uac_bypass_cmstp` extension.
 
+See [UPSTREAM.md](UPSTREAM.md) for the upstream commit each suite was synced
+against and the refresh procedure.
+
+
 ---
 *Note: This repository is for educational and authorized testing purposes only.*
